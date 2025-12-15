@@ -158,37 +158,25 @@ export default function LandingPage() {
         <div className="container">
           <h2 className="section-title">Notre Équipe</h2>
           <div className="team-grid">
-            <div className="team-card">
-              <div className="team-avatar">
-                <div className="avatar-placeholder">YE</div>
-              </div>
-              <h3>Yassir El Idrissi</h3>
+
+          <div className="team-card">
+            <img src="/naim.png" className="team-image"/>
+            <div className="team-content">
+              <h3>Abdessamad Naim</h3>
               <p className="team-role">Full-Stack Developer</p>
-              <p className="team-bio">
-                Architecte principal de la plateforme avec expertise en développement web moderne
-              </p>
+              
             </div>
-
-            <div className="team-card">
-              <div className="team-avatar">
-                <div className="avatar-placeholder">IB</div>
-              </div>
-              <h3>Imane Bensalem</h3>
-              <p className="team-role">UI/UX Designer</p>
-              <p className="team-bio">Créatrice de l'interface élégante et intuitive que vous voyez</p>
-            </div>
-
-            <div className="team-card">
-              <div className="team-avatar">
-                <div className="avatar-placeholder">AC</div>
-              </div>
-              <h3>Adam Chafik</h3>
-              <p className="team-role">Software Engineer</p>
-              <p className="team-bio">Spécialiste en architecture backend et optimisation de performance</p>
-            </div>
-
-            
           </div>
+
+          <div className="team-card">
+            <img src="/image.png" className="team-image"/>
+            <div className="team-content">
+              <h3>Omar Himmi</h3>
+              <p className="team-role">Full-Stack Developer</p>            
+            </div>
+          </div>
+
+      </div>
         </div>
       </section>
 
@@ -251,12 +239,10 @@ export default function LandingPage() {
         </div>
 
       </div>
-
       <div className="footer-bottom">
         <p>© 2025 Plateforme Médicale — Tous droits réservés.</p>
       </div>
     </footer>
-
     </div>
   )
 }

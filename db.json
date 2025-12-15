@@ -103,10 +103,18 @@
   ],
   "rendezVous": [
     {
-      "id": "d1c4",
-      "patient": 7,
-      "date": "2026-12-22",
-      "heure": "20:00",
+      "id": "51c9",
+      "patient": 2,
+      "date": "2025-12-15",
+      "heure": "14:09",
+      "motif": "Consultation",
+      "statut": "En attente"
+    },
+    {
+      "id": "a524",
+      "patient": 5,
+      "date": "2025-12-15",
+      "heure": "17:00",
       "motif": "Consultation",
       "statut": "En attente"
     }
@@ -121,6 +129,46 @@
       "tarif": "990",
       "modePaiement": "Carte Bancaire",
       "id": "6676"
+    },
+    {
+      "id": "ef49",
+      "patient": "Elfarissi Youssef",
+      "date": "2025-12-15",
+      "motif": "Consultation",
+      "diagnostic": "asd",
+      "ordonnance": "asdsa",
+      "tarif": "900",
+      "modePaiement": "Espèces"
+    },
+    {
+      "id": "d1ca",
+      "patient": "Ali Ahmed",
+      "date": "2025-12-15",
+      "motif": "Certificat",
+      "diagnostic": "asd",
+      "ordonnance": "qwe",
+      "tarif": "200",
+      "modePaiement": "Virement"
+    },
+    {
+      "id": "8d06",
+      "patient": "Elfarissi Youssef",
+      "date": "2025-12-16",
+      "motif": "Contrôle",
+      "diagnostic": "asd",
+      "ordonnance": "asd",
+      "tarif": "250",
+      "modePaiement": "Espèces"
+    },
+    {
+      "id": "38d7",
+      "patient": "Ali Ahmed",
+      "date": "2025-12-16",
+      "motif": "Vaccination",
+      "diagnostic": "qwe",
+      "ordonnance": "asd",
+      "tarif": "200",
+      "modePaiement": "Carte Bancaire"
     }
   ]
 }

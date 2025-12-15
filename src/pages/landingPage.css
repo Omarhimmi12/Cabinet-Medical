@@ -227,7 +227,6 @@ body {
   }
 }
 
-
 /* Features Section */
 .features {
   width: 100%;
@@ -256,8 +255,6 @@ body {
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 32px;
 }
-
-
 
 .feature-card {
   background: white;
@@ -338,65 +335,46 @@ body {
 
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 40px;
-  margin-top: 64px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
 }
 
 .team-card {
-  text-align: center;
-  padding: 20px;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.02) 0%, rgba(240, 147, 251, 0.02) 100%);
   border-radius: 16px;
-  background: var(--bg-light);
-  border: 1px solid var(--border-color);
-  transition: all 0.3s ease;
+  padding: 18px 10px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
 .team-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow-lg);
-  border-color: var(--primary-color);
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12), 0 20px 50px rgba(0, 0, 0, 0.18);
 }
 
-.team-avatar {
-  margin-bottom: 24px;
-  display: flex;
-  justify-content: center;
-}
-
-.avatar-placeholder {
-  width: 100px;
-  height: 100px;
+.team-image {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  font-weight: 700;
-  font-size: 24px;
-  box-shadow: var(--shadow-lg);
+  margin: 0 auto 16px; 
+  display: block;
 }
 
-.team-card h3 {
-  font-size: 20px;
+.team-content {
+  padding: 15px;
+}
+
+.team-content h3 {
+  margin: 10px 0 4px;
   font-weight: 700;
-  margin-bottom: 8px;
-  color: var(--text-dark);
 }
 
 .team-role {
-  font-size: 14px;
   color: var(--primary-color);
   font-weight: 600;
-  margin-bottom: 12px;
-  letter-spacing: 0.5px;
-}
-
-.team-bio {
-  font-size: 14px;
-  color: var(--text-light);
-  line-height: 1.6;
+  margin-bottom: 8px;
 }
 
 /* CTA Section */
