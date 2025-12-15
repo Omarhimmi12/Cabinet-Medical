@@ -5,18 +5,15 @@ export default function Planning() {
   const today = new Date();
   const todayStr = today.toISOString().split("T")[0];
 
-  // 🔹 Redux data
   const rdv = useSelector(state => state.rdv.list);
   const consultations = useSelector(state => state.consultations.list);
   const patients = useSelector(state => state.patients.list);
 
-  // 🔍 Helper: get patient full name by ID
   const getPatientName = (id) => {
     const p = patients.find(p => p.id === Number(id));
     return p ? `${p.nom} ${p.prenom}` : "Patient inconnu";
   };
 
-  // 📅 Today RDV
   const todayRDV = rdv
     .filter(r => r.date === todayStr)
     .map(r => ({
@@ -27,18 +24,16 @@ export default function Planning() {
       statut: r.statut
     }));
 
-  // 🩺 Today consultations
   const todayConsultations = consultations
     .filter(c => c.date === todayStr)
     .map(c => ({
       type: "Consultation",
       heure: c.heure || "",
-      patient: c.patient, // already a name
+      patient: c.patient,
       motif: c.motif,
       statut: "Effectuée"
     }));
 
-  // 🔀 Merge & sort by hour (if exists)
   const planning = [...todayRDV, ...todayConsultations].sort((a, b) => {
     if (!a.heure) return 1;
     if (!b.heure) return -1;
@@ -61,7 +56,6 @@ export default function Planning() {
               key={index}
               className="list-group-item d-flex justify-content-between align-items-center"
             >
-              {/* Left */}
               <div>
                 <span
                   className={`badge me-2 ${
@@ -77,7 +71,6 @@ export default function Planning() {
                 </div>
               </div>
 
-              {/* Right */}
               <div className="text-end">
                 {item.heure && (
                   <div className="fw-bold">{item.heure}</div>
